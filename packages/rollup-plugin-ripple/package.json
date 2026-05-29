@@ -20,7 +20,7 @@
 	},
   "devDependencies": {
     "ripple": "workspace:*",
-    "rollup": "^2.33.3",
+    "rollup": "^2.80.0",
     "source-map": "^0.7.3",
     "uvu": "^0.5.6"
   }
